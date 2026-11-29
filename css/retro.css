@@ -1,14 +1,14 @@
 :root {
   --amber: #ffbb00;
   --choco: #995555;
-  --dark: #001F01;
+  --dark: #001f01;
   --cyan: #a0e4ff;
   --grey: #bfbfbf;
   --red: #f65a5a;
   --gold: #c99738;
   --white: #dddddd;
 
-/* original colors...
+  /* original colors...
   --amber: #ffbb00;
   --choco: #995555;
   --dark: #2E3838;
@@ -66,7 +66,6 @@
 
 html {
   background: var(--background);
-  /* box-shadow: inset 0 0 100% black; */
   padding-top: 2em;
   padding-left: 1em;
   min-height: 100vh;
@@ -78,16 +77,20 @@ body {
   color: var(--text);
   font-family: "DM Serif Display", serif;
   font-weight: 400;
-  line-height:1.25;
+  line-height: 1.25;
   font-size: var(--font-size);
   overflow: auto;
   position: relative;
   box-shadow:
     inset var(--stripe-size) var(--stripe-size) 0 0 var(--choco),
-    inset calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 2) 0 0 var(--red),
-    inset calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 3) 0 0 var(--gold),
-    inset calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 4) 0 0 var(--amber),
-    inset calc(var(--stripe-size) * 5) calc(var(--stripe-size) * 5) 0 0 var(--cyan);
+    inset calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 2) 0 0
+      var(--red),
+    inset calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 3) 0 0
+      var(--gold),
+    inset calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 4) 0 0
+      var(--amber),
+    inset calc(var(--stripe-size) * 5) calc(var(--stripe-size) * 5) 0 0
+      var(--cyan);
 
   &:before {
     /* fix radius by not having one and covering it with a radial gradient :P */
@@ -101,16 +104,16 @@ body {
     height: var(--rainbow-size);
     width: var(--rainbow-size);
     background: var(--choco);
-    background-image:
-      radial-gradient(circle at var(--rainbow-size) var(--rainbow-size),
-        var(--background) 0 var(--stripe-size),
-        var(--cyan) var(--stripe-size) calc(var(--stripe-size) * 2),
-        var(--amber) calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 3),
-        var(--gold) calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 4),
-        var(--red) calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 5),
-        var(--choco) calc(var(--stripe-size) * 5) var(--rainbow-size),
-        var(--background) var(--rainbow-size) 100%
-      );
+    background-image: radial-gradient(
+      circle at var(--rainbow-size) var(--rainbow-size),
+      var(--background) 0 var(--stripe-size),
+      var(--cyan) var(--stripe-size) calc(var(--stripe-size) * 2),
+      var(--amber) calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 3),
+      var(--gold) calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 4),
+      var(--red) calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 5),
+      var(--choco) calc(var(--stripe-size) * 5) var(--rainbow-size),
+      var(--background) var(--rainbow-size) 100%
+    );
   }
 }
 
@@ -134,43 +137,91 @@ a {
   }
 }
 
-p a { text-decoration: underline }
+p a {
+  text-decoration: underline;
+}
 
-p, ul, ol, .h1, h1, .h2, h2 { padding: 1.25em 0; }
-li { padding: 0.5em 0; }
-.h3, h3, h4, .h4, .h5, h5 { padding: 1.51786em 0; }
-.h1, h1 { font-size: 3em; }
-.h2, h2 { font-size: 2em; }
-.h3, h3 { font-size: 1.75em; }
-.h4, h4 { font-size: 1.5em }
-.h5, h5 {  font-size: 1.33em }
+p,
+ul,
+ol,
+.h1,
+h1,
+.h2,
+h2 {
+  padding: 1.25em 0;
+}
+li {
+  padding: 0.5em 0;
+}
+.h3,
+h3,
+h4,
+.h4,
+.h5,
+h5 {
+  padding: 1.51786em 0;
+}
+.h1,
+h1 {
+  font-size: 3em;
+}
+.h2,
+h2 {
+  font-size: 2em;
+}
+.h3,
+h3 {
+  font-size: 1.75em;
+}
+.h4,
+h4 {
+  font-size: 1.5em;
+}
+.h5,
+h5 {
+  font-size: 1.33em;
+}
 
-.h1, h1,
-.h2, h2,
-.h3, h3,
-.h4, h4,
-.h5, h5 {
+.h1,
+h1 {
+  line-height: 2;
+  box-shadow: inset 0 -0.1em 0 0 var(--cyan);
+}
+
+.h1,
+h1,
+.h2,
+h2,
+.h3,
+h3,
+.h4,
+h4,
+.h5,
+h5 {
   font-family: "Montserrat", sans-serif;
   color: var(--heading);
   display: block;
   font-weight: 900;
-  line-height: 2;
   margin: 0;
-  box-shadow: inset 0 -0.1em 0 0 var(--red);
 
+  text-shadow: -0.1em 0 var(--cyan);
+
+  @media (prefers-color-scheme: dark) {
+    text-shadow: none;
+  }
 }
 
-.sr-only{
-  position:absolute;
-  border:0;
-  clip:rect(0,0,0,0);
+.sr-only {
+  position: absolute;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
   clip-path: inset(50%);
-  height:1px;
-  width:1px;
-  margin:-1px;
-  padding:0;
-  overflow:hidden;
-  white-space:nowrap;
+  height: 1px;
+  width: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
 }
 
 header#top {
@@ -181,12 +232,14 @@ header#top {
   height: var(--rainbow-size);
 }
 
-header#top small { display: none; }
+header#top small {
+  display: none;
+}
 
 header#top a,
 header#top #menuopen {
   background: var(--background);
-  border: none!important;
+  border: none !important;
   color: var(--link);
   display: block;
   font-family: "Montserrat", sans-serif;
@@ -210,7 +263,7 @@ header#top #menuopen {
 }
 
 header#top h1 {
-  display:flex;
+  display: flex;
   padding: 0;
   margin: 0;
   font-size: var(--rainbow-size);
@@ -222,15 +275,22 @@ header#top h1 {
 header#top h1 a {
   background: transparent;
   color: var(--background);
-  border-bottom: none!important;
+  border-bottom: none !important;
   text-decoration: none !important;
   font-size: calc(var(--rainbow-size) * 1.2);
   font-weight: 900;
   margin-top: -0.1em;
 
+  text-shadow: -0.1em 0 var(--dark);
+
+  @media (prefers-color-scheme: dark) {
+    text-shadow: none;
+  }
+
   &:hover {
     background: var(--background);
     color: var(--link);
+    text-shadow: none;
   }
 
   .fullname {
@@ -282,11 +342,11 @@ nav.subnav a {
 
 .featured-img {
   box-sizing: content-box;
-  border-top: 1rem solid #D3D3EE;
-  border-right: 1rem solid #D3D3EE;
-  border-left: 1rem solid #D3D3EE;
-  border-bottom: 5rem solid #D3D3EE;
-  box-shadow: 0 10px inset #BDBDEE;
+  border-top: 1rem solid #d3d3ee;
+  border-right: 1rem solid #d3d3ee;
+  border-left: 1rem solid #d3d3ee;
+  border-bottom: 5rem solid #d3d3ee;
+  box-shadow: 0 10px inset #bdbdee;
   rotate: 5deg;
   margin: 1em;
   background: black;
@@ -322,15 +382,38 @@ footer,
   padding: 1em;
 }
 
-
 time {
   display: block;
   text-align: center;
-  border-bottom: 0.1rem solid var(--cyan);
+  text-transform: uppercase;
   margin: 0 1rem;
   font-size: 1.5em;
   font-family: "Montserrat", sans-serif;
   font-weight: 900;
+  color: var(--background);
+  text-shadow: -0.1em 0 var(--dark);
+  font-size: 1.3em;
+  line-height: 1;
+  background: transparent;
+  color: var(--background);
+  border-bottom: none !important;
+  text-decoration: none !important;
+  font-weight: 900;
+  margin-top: -0.1em;
+  padding: 0;
+
+  text-shadow: -0.1em 0 var(--dark);
+
+  @media (prefers-color-scheme: dark) {
+    text-shadow: none;
+  }
+  --rainbow-size: 0.2em;
+  box-shadow:
+    inset 0 var(--rainbow-size) 0 0 var(--choco),
+    inset 0 calc(var(--rainbow-size) * 2) 0 0 var(--red),
+    inset 0 calc(var(--rainbow-size) * 3) 0 0 var(--gold),
+    inset 0 calc(var(--rainbow-size) * 4) 0 0 var(--amber),
+    inset 0 calc(var(--rainbow-size) * 5) 0 0 var(--cyan);
 }
 
 footer {
@@ -388,13 +471,15 @@ footer {
   fill: var(--link-hover);
 }
 
-.wallpaper { display: none; }
+.wallpaper {
+  display: none;
+}
 
-blockquote p:first-of-type{
+blockquote p:first-of-type {
   padding-top: 0;
 }
 
-blockquote p:last-of-type{
+blockquote p:last-of-type {
   padding-bottom: 0;
 }
 
@@ -404,7 +489,7 @@ blockquote {
   border-radius: 1em;
   background: black;
   padding: 1em;
-  background: rgba(0,0,0,0.25);
+  background: rgba(0, 0, 0, 0.25);
 }
 
 blockquote::before {
@@ -814,13 +899,15 @@ blockquote::before {
   color: #a6e22e;
 }
 
-@media (max-width: 1540px) { /* magic number to shrink name */
+@media (max-width: 1540px) {
+  /* magic number to shrink name */
   header#top h1 a .fullname {
     display: none;
   }
 }
 
-@media (max-width: 1300px) { /* magic number hamburger nav */
+@media (max-width: 1300px) {
+  /* magic number hamburger nav */
   html {
     margin: 0;
     padding: 1rem 0 0 0;
@@ -842,7 +929,7 @@ blockquote::before {
       display: none;
     }
     html:has(#navbar:popover-open) {
-        overflow: hidden;
+      overflow: hidden;
     }
     #navbar:popover-open {
       --rainbow-size: 100vw;
@@ -856,17 +943,20 @@ blockquote::before {
       width: 100%;
       margin: 5em 0;
       position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background-image:
-        linear-gradient(to right,
-          var(--background) 0 var(--stripe-size),
-          var(--cyan) var(--stripe-size) calc(var(--stripe-size) * 2),
-          var(--amber) calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 3),
-          var(--gold) calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 4),
-          var(--red) calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 5),
-          var(--choco) calc(var(--stripe-size) * 5) var(--rainbow-size),
-          var(--background) var(--rainbow-size) 100%
-        );
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: linear-gradient(
+        to right,
+        var(--background) 0 var(--stripe-size),
+        var(--cyan) var(--stripe-size) calc(var(--stripe-size) * 2),
+        var(--amber) calc(var(--stripe-size) * 2) calc(var(--stripe-size) * 3),
+        var(--gold) calc(var(--stripe-size) * 3) calc(var(--stripe-size) * 4),
+        var(--red) calc(var(--stripe-size) * 4) calc(var(--stripe-size) * 5),
+        var(--choco) calc(var(--stripe-size) * 5) var(--rainbow-size),
+        var(--background) var(--rainbow-size) 100%
+      );
       a {
         font-size: 12vw;
         margin: 0.5rem;
@@ -876,7 +966,7 @@ blockquote::before {
     #menuopen {
       display: inline-block;
       font-family: "Montserrat", sans-serif;
-      border: none!important;
+      border: none !important;
       text-decoration: none !important;
       margin: -0.85rem 0.5rem 0 0;
       padding: 0 0.25em;
@@ -890,24 +980,42 @@ blockquote::before {
     }
   }
   body {
-  box-shadow:
-    inset 0 var(--stripe-size) 0 0 var(--choco),
-    inset 0 calc(var(--stripe-size) * 2) 0 0 var(--red),
-    inset 0 calc(var(--stripe-size) * 3) 0 0 var(--gold),
-    inset 0 calc(var(--stripe-size) * 4) 0 0 var(--amber),
-    inset 0 calc(var(--stripe-size) * 5) 0 0 var(--cyan);
-    &:before { display:none; }
+    box-shadow:
+      inset 0 var(--stripe-size) 0 0 var(--choco),
+      inset 0 calc(var(--stripe-size) * 2) 0 0 var(--red),
+      inset 0 calc(var(--stripe-size) * 3) 0 0 var(--gold),
+      inset 0 calc(var(--stripe-size) * 4) 0 0 var(--amber),
+      inset 0 calc(var(--stripe-size) * 5) 0 0 var(--cyan);
+    &:before {
+      display: none;
+    }
   }
-  .h1, h1 { font-size: 2em; }
-  .h2, h2 { font-size: 1.75em; }
-  .h3, h3 { font-size: 1.5em; }
-  .h4, h4 { font-size: 1.33em }
-  .h5, h5 {  font-size: 1.15em }
+  .h1,
+  h1 {
+    font-size: 2em;
+  }
+  .h2,
+  h2 {
+    font-size: 1.75em;
+  }
+  .h3,
+  h3 {
+    font-size: 1.5em;
+  }
+  .h4,
+  h4 {
+    font-size: 1.33em;
+  }
+  .h5,
+  h5 {
+    font-size: 1.15em;
+  }
   .archive.portfolio {
     column-count: 1;
   }
 }
-@media (min-width: 1300px) { /* unhamburger the menu */
+@media (min-width: 1300px) {
+  /* unhamburger the menu */
   nav#navbar[popover] {
     position: static;
     width: auto;
@@ -919,13 +1027,15 @@ blockquote::before {
   }
 }
 
-@media (min-width: 600px) and (max-width: 1300px) { /* magic number to shrink name */
+@media (min-width: 600px) and (max-width: 1300px) {
+  /* magic number to shrink name */
   header#top h1 a .fullname {
     display: inline;
   }
 }
 
-@media (max-width: 580px) { /* magic number to shrink name */
+@media (max-width: 580px) {
+  /* magic number to shrink name */
   header#top h1 a .fullname {
     display: none;
   }
@@ -934,7 +1044,6 @@ blockquote::before {
     margin: 0 auto;
   }
 }
-
 
 @media (prefers-reduced-motion: reduce) {
   *,
