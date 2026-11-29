@@ -1,8 +1,7 @@
 ---
 layout: post
-title: A Monastic Look at Perl
-published: false
-tags: article, 100 days to offload
+title: "A Monastic Look at Perl"
+tags: article, 100 days to offload, community, virtues
 ---
 
 (this article is also available in [Tilde Zine Issue 9][27])
@@ -29,14 +28,14 @@ awk, Fortran, COBOL, PL/I, BASIC-PLUS, SNOBOL, Lisp, Ada, C++, and Python"
 languages ruled rather than sucked." Unlike [Python's "one obvious way to do
 it"][18], perl's motto is TMTOWTDI ["There's More Than One Way To Do It"][19]. Learning
 to get the same results with different code is one of the steps to [becoming a
-Perl Ninja][20].[^6]
+Perl Ninja][20].[^2]
 
 In the early 90s [Perl became the language of the dynamic web][11] because it
 was a "Glue Language" to glue together Unix commands, it was only natural to
 use it to glue websites together with [CGI scripts][21]. But I'm not here to
 present a chronology of Perl over the years, I wasn't there for it, anyhow
 [it's been done][3]. I remember some time the late 1990s when I was first
-trying to become a "real programmer" that I picked up some "Learn Perl in 24
+trying to become a "real programmer"[^3] that I picked up some "Learn Perl in 24
 hours" book, and not having much success in 24 hours put off the whole thing
 for nearly 20 years.  I've since learned to hack perl a bit and landed a job
 where it's used extensively. When you dig into what's available in the [perl
@@ -76,7 +75,7 @@ everything and [steal like an artist.][25]
 You may be familiar with [Wall's Famous "Three Virtues of a Programmer"][9]: Laziness,
 Impatience and Hubris; but in his [second "State of the Onion"][10] &mdash;
 delivered at the 1998 Perl conference &mdash; he expands
-on that with three virtues of community[^2]
+on that with three virtues of community[^5]
 
 > \[The three virtues of a Programmer\] are virtues of passion. They are not,
 > however, virtues of community.  The virtues of community sound like their
@@ -87,7 +86,7 @@ on that with three virtues of community[^2]
 > us this far. These are the virtues that will carry our community into the
 > future, if we do not abandon them.
 >
-> Basically, we just have to stay the course. Friedrich Nietzsche[^3] called it "a
+> Basically, we just have to stay the course. Friedrich Nietzsche[^6] called it "a
 > long obedience in the same direction", which is a good snappy slogan. But I
 > like the full quote too:
 >
@@ -97,7 +96,7 @@ on that with three virtues of community[^2]
 
 The passions that drive us must be tempered and honed. Diligence, Patience,
 and Humility are like older [monastic tenets][22], are virtues that cultivate
-a mindfulness that TMTOWTDI[^5] applies to more than just code, and a grace
+a mindfulness that TMTOWTDI[^7] applies to more than just code, and a grace
 that comes from recognizing that we don't all share the same thought processes
 and experiences to do things in the same "one obvious way." There might not
 even be one obvious way &mdash; once you've begun working diligently you'll
@@ -107,11 +106,12 @@ life.
 
 
 [^1]: A [Benevelent Dictator For Life][4]
-[^2]: Something I've been thinking about a lot lately
-[^3]: See? Larry's not holding a grudge against the dude who famously said "God is dead"
+[^2]: Ninjas are sort of like Monks, right?
+[^3]: No True Programmer puts Sugar on their Porridge
 [^4]: He probably read the contents instead of weaponizing the book
-[^5]: There's More Than One Way To Do It, remember.
-[^6]: Ninjas are sort of like Monks, right?
+[^5]: Community is something I've always been interested in.
+[^6]: See? Larry's not holding a grudge against the dude who famously said "God is dead," we can all learn from people we disagree with.
+[^7]: There's More Than One Way To Do It, remember.
 
 [1]: https://www.math.utah.edu/docs/info/perl_5.html#SEC7
 [2]: https://archive.org/details/programmingperl000wall
