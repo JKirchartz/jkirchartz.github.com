@@ -1,23 +1,35 @@
-AI Art is Anti-Art
-==================
+---
+layout: post
+title: "AI Art is Anti-Art"
+published: false
+tags: article, 100 days to offload, AI, Art
+---
 
-Wikipedia states that "Anti-art is a loosely used term applied to an array of
+Wikipedia explains that "Anti-art is a loosely used term applied to an array of
 concepts and attitudes that reject prior definitions of art and question art in
 general.  Somewhat paradoxically, anti-art tends to conduct this questioning
 and rejection from the vantage point of art." -- as an art school student,
-philosophy nerd, and life long fan of the DADAists (the mother of all Anti-Art) I
+philosophy nerd, and life long fan of the Dadaists (the mother of all Anti-Art) I
 believe this "Anti-Art" term can be accurately applied to AI Art.
 
-Literature is Art -- it's one of the main parts that early AI was trained on; I
-personally participated in National Novel Generation Month between 2015 and
-2021, and am considering participating now in 2026; and applied algorithms and
-algorithmic training to a variety of publicly domain texts. But, I admit some
+The Current opinion of the US Copyright Office is that Generated AI output is
+only somewhat protected by copyright if it's produced with enough of "the sweat
+of the brow" of a human. Works entirely produced by AI are unprotected; but
+being manipulated and compiled by humans may gain some legal protections.
+materials being regenerated into content vs the content made "by the sweat of
+the brow" of human intellect. Their position is that the prompt inputs are
+protected works, but the genertive output is not. I believe this is sensible.
+
+Literature is Art -- it's one of the main arts that early AI (Machine Learning)
+was trained on; I personally participated in National Novel Generation Month
+between 2015 and 2021; and applied algorithms and algorithmic training to a
+variety of publicly domain texts. I generally worked with public domain texts
+from Project Gutenberg, or licenced under Creative Commons; But, I admit some
 are dubious on copyright, like [The Beatles
 Bible](https://jkirchartz.com/NaNoGenMo/2017/) -- I'd say my use was
-transformative fair-use quotations of the lyrics, not sure a lawyer or a court
-would agree; But I digress, back to my point: If Literature is Art, then the
-prompt written into the AI is an Art. But the output of the AI is still
-Anti-Art.
+transformative fair-use quotations of the lyrics, but a lawyer or a court might
+disagree; But I digress, back to my point: If Literature is Art, then the
+prompt written into the AI is an Art.
 
 There's a Balinese saying like "We have no art, we do everything as beautifully
 as possible," according to Sam Keen -- in their traditional culture there is no
@@ -36,7 +48,7 @@ until it's in the customer's hands.
 I suppose, in a way, there's a sort of western view that could make "AI Art"
 into Art; AI strives towards a type of perfection -- but it's a stunted
 perfection: user happiness is the intent and the final form of "AI Art" is
-curated by them, the image is a secondary response to the initial Literary Art
+curated by the user, the image is a secondary response to the initial Literary Art
 provided by the user's prompt, the prompt may be edited several times over
 (another part of the literary process); but the final image, while curated, is
 still Anti-Art.
