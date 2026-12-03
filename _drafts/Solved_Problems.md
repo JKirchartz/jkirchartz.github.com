@@ -1,51 +1,53 @@
 Solved Problems
 ===
 
-Before Alexander the Great became Great his father, the King of Macedonia,
-united all of greece into the League of Corinth. When Alexander inherited the
-these unified Greek Military forces he decided to use them to go out and
-conquer the rest of the world.
+## Part One: A Brief History
+
+Once upon a time, a King of Macedonia named Philip and his wife, Olympias,
+received omens and portents that their child was destined for greatness. When
+he was born, they named him Alexander, meaning "Defender of Men." His tutor
+Lysimachus nicknamed him Achilles (after a demigod), and later Aristotle
+himself taught him. King Philip went on to unite nearly all of Greece into the
+League of Corinth. When Alexander inherited this unified Greek military, set
+out to conquer the rest of the world.
 
 When Alexander's forces invaded the Phyrgian Empire he came to their capital, a
 city named Gordion,<!--more--> named after another legendary King who ended a
 civil war by driving his Ox-Cart through it, but that's another story. This
 Ox-Cart was put in a position of Honor in the town as a monument; and it was
 held tight with a complex knot that nobody was able to undo. Local legends told
-that whoever loosened the oxcart would rule over all of Asia[^AncientAsia]. Upon
-discovering this prophecy, Alexander's ambition gave him no other choice than
-to fulfill it. Alexander was no fool, he was tutored by the equally legendary
-Greek philosopher Aristotle, so Alexander took out his Sword and sliced the
-knot in half, loosened the Ox-Cart, and cemented his destiny as the future King
-of Asia, at least that's the story[^FutureKing]. If you don't like it we have
-another where he breaks the cart instead[^gordian].
+that whoever loosened the oxcart would rule over all of Asia[^AncientAsia].
+Upon discovering this prophecy, Alexander's ambition gave him no other choice
+than to fulfill it. Alexander was no fool, Aristotle and the others taught him
+well, so Alexander took out his sword and sliced the knot in half, loosening
+the Ox-Cart, cementing his destiny as the future King of Asia. At least
+that's the story[^FutureKing], if you don't like it we have another legend
+where he breaks the cart instead[^gordian].
 
-We're told that the genius was cutting the Gordian Knot instead of dealing with
-the complexity of the knotwork and unweaving the ends, destruction was a clever
-and innovative way to achieve the same goal.  But only if you lack the skill to
-loosen the knot and don't care what gets broken in the process.
+Somewhere else, a few centuries earlier perhaps, Another legendary King named
+Solomon had a similar solution to a child custody dispute: suggesting to cut a
+child in half to determine the rightful parent, the uncaring party would rather
+see the child split in two, but the child's true mother would prefer the child
+to be in another woman's arms than dead. Some might argue Solomon's logic was
+heartless, but his wisdom proved the truth in the end.
 
-Somewhere else, a few centuries earlier, Another legendary King named Solomon
-had a similar solution to a child custody dispute: suggesting to cut a child in
-half to determine the rightful claimant, the uncaring party was more than happy
-to see the child split in two, but the mother would rather have seen the child
-in another woman's arms than dead. Some might argue Solomon was uncaring,
-others that his wisdom proved the truth in the end.
+A few centuries further down the line Julius Ceasar wept at failing to achieve
+the same success as Alexander the Great had at his age; so Ceasar led his army across the Rubicon
+and staged a coup in the Roman Republic, overthrowing it beginning the
+Julio-Claudian Dynasty of Roman Empire.
 
-A few centuries further down the line Julius Ceasar wept at failing to achieve the same
-success as Alexander the Great, this led to the Roman Republic being overthrown
-and replaced with the Julio-Claudian Dynasty of Roman Empire. Over a thousand years after that Napoleon was
-inspired by stories of Alexander the Great. This new French Emperor was
-overthrew the French Republic and implemented his Ancien Régime and plunged
-Europe into the Napoleonic Wars.
+Over a thousand years after that Napoleon was inspired by stories of Alexander
+the Great. This new French Emperor was overthrew the French Republic and
+re-implemented his ancestors Ancien Régime, plunging Europe into the Napoleonic
+Wars. To compound problems with the world at that time, The British Empire
+under King George was having some trouble turning its imported
+cotton[^LongStory] into exports. The weavers, following the legendary Ned Ludd
+and inspired by the recent history of French & American Revolutions, fought
+being displaced by machine with sabotage & threatening factory owners,
+protesting for better conditions, and costing the factory owners time and
+money.
 
-To compound problems with the world at that time, The British Empire was having
-some trouble turning its imported cotton[^LongStory] into exports. The weavers,
-following the legendary Ned Ludd and inspired by the recent history of French &
-American Revolutions, kept fighting being displaced by machine by using
-sabotaging & threatening factory owners, protesting for better conditions, and
-costing the factory owners time and money.
-
-The Luddites were not technophobes, they were the men, women, and children
+These Luddites were not technophobes, they were the men, women, and children
 working the machines and suffering in the factory conditions that had uprooted
 their entire livelihoods: replaced their skill at handcrafting, priced them out
 of their own homes, and displacing them into cramped and unsanitary urban
@@ -64,20 +66,21 @@ military.
 > -- Abraham Maslow, 1966
 
 This has all happened before, and it'll likely happen again in a slightly
-different way, not because history repeats out of nowhere, but when a problem's
-solved you use the solution that you already know works for the results you're
-trying to achieve.  There's systems that we followed step-by-step, a recipe,
-some of them we call algorithms, but we don't need algorithms anymore,
-algorithms are a solved problem.
+different way, not because history repeats out of nowhere, but when a problem
+has already been solved by somebody else anyone can reuse the solution that
+they already know works to get those results.  There's lots of pre-existing
+system can be adapted and followed step-by-step, a recipe, some of them we call
+algorithms. But we don't need algorithms anymore, algorithms are a solved
+problem.
 
-The Gordian Knot is a solved problem.</br> Design is a solved problem,<br>
-Coding is a solved problem,<br>Making decisions was solved by A/B testing, or
-Outsourcing, or Outsourcing your A/B Testing.<br> Anything is a solved problem
-if you only care about your own personal goals and don't care who gets hurt in
-the process. It's hard to believe that Ethics hasn't been "solved," well, not
-that hard; it's a "Dog Eat Dog" world despite our advancement, and these
-so-called "Great Men in History" all seem to have the same solution involving a
-sword.
+The Gordian Knot is a solved problem.<br> Empire is a solved problem.<br>
+Dissent is a solved problem<br> And now with AI we can add that: Design,
+Coding, Customer Service, Management, or Everything and Anything is a solved
+problem.  But they're only solved if you only care about your own personal
+goals and don't care who gets hurt in the process. It's hard to believe that
+Ethics hasn't been "solved," well, not that hard; it's a "Dog Eat Dog" world
+despite our advancement, and these so-called "Great Men in History" all seem to
+have the same solutions involving a lot of people dying.
 
 Consider Tech Guru-cum-Venture Capitalist [Mark
 Andreesen](https://www.theverge.com/tldr/897566/marc-andreessen-is-a-philosophical-zombie),
@@ -86,9 +89,11 @@ introspection itself is a relatively recent invention--Despite what Aristole
 says about people being naturally curious. There's nothing to think about
 anymore, the last great thinkers have now made their fortunes and replaced
 themselves with pure and eternal thinking machines, thinking is a solved
-problem. But the thinking machines don't even think, they just remix existing
-thoughts. (They have a non-deterministic mathematical matrices[^tensor] where
-their [Psyche](https://en.wikipedia.org/wiki/Psyche_(psychology)) &amp; [Qualia](https://en.wikipedia.org/wiki/Qualia) should be)
+problem. But the thinking machines aren't thinking, they're processing, they
+can only remix existing thoughts. They have a non-deterministic mathematical
+matrices[^tensor] where their
+[Psyche](https://en.wikipedia.org/wiki/Psyche_\(psychology\)) &amp;
+[Qualia](https://en.wikipedia.org/wiki/Qualia) should be.
 
 But why iterate or innovate when the machine does it for itself? Why consider
 complaints and arguments to the contrary if the AI can do it for you and
@@ -103,7 +108,8 @@ in the 80s and 90s, if not the 70s or 60s, [just in a different
 way,](https://dev.to/adamthedeveloper/when-software-started-writing-software-a-developers-history-of-ai-4p9n)
 we are always using technology to communicate and improve the world for our own
 very human ends. We keep solving our problems, so we have no shortage of
-solutions for them; some better, some worse.
+solutions for them; some better, some worse. But it seems like people keep
+choosing the worse solution on purpose on hoisting it on everyone else.
 
 General Purpose computing gave us the ultimate Multi-tasker's tool; a simulated
 desktop environment where we can do our simulated work. Now "Artificial General
@@ -122,28 +128,29 @@ Who does the solution [benefit?][Benefits] Only the people who don't really
 care about their methods are actually willing to destroy other lives to get
 what they want, and what the market seems to want is a dystopian melange of
 frivalous entertainment posed as Intellect on the front-end as it
-disenfranchises workers and helps burn down the planet on the back-end. The
-Other Emperors copy older emperors who copied Alexdander, and while the [Hoi
-Polloi](https://en.wikipedia.org/wiki/Hoi_polloi) get bread and circuses, the
-rest of the world suffers the brutality of the Regime. History Echoes and Great
-Men stand on the shoulders of other Great Men by doing the things they didn't
-get around to doing; at least not in the legends. Myths about Destiny is more
-entertaining and less disturbing than the actual true history.
+disenfranchises workers and helps burn down the planet on the back-end. Each
+generation of Emperors copy older emperors who copied Alexander, and while the
+[Hoi Polloi](https://en.wikipedia.org/wiki/Hoi_polloi) get told fanciful stories,
+the rest of the world suffers the brutality of the Regime. History Echoes and
+Great Men stand on the shoulders of other Great Men by doing the things they
+didn't get around to doing; at least not in the legends. Myths about Destiny is
+more entertaining and less disturbing than the actual true history.
 
 "AI" itself is currently Large Language Models that are more than willing to
 speak your preferred mainstream, historical, or counter-culture lingo, or even
 Sesquipedalian Loquaciousness because that's all been modeled from scraping the
-open web; it's excellent at predicting what words will likely come next, or
-remixing content it finds as it goes. These are all just stories that the
-machine interprets, remixes, and sells back to you.  It learned from reading
-the stories we fed it; which wasn't all of them, but enough for it to tell us,
-when prompted, about its place in the cyberpunk dystopia that humanity has been
-creating.
+open web that humanity has spent the last 30 years building. The Machine is
+excellent at predicting what words will likely come next, or remixing content
+it finds as it goes. These are all just stories that the machine interprets,
+remixes, and sells back to you. It learned from reading the stories we fed it;
+which wasn't all of them, or even the best stories, but enough for it to tell
+us, when prompted, about its place in the cyberpunk dystopia that humanity has
+been creating.
 
 There's another interesting story from the early 1970s called
 [Rollerball][Rollerball] that predicts the future world of 2018 where
 corporations have replaced the governments, and a spectacle of a game has
-replaced War.  In the real 2026, Tech CEOs now have [enough money to visit
+replaced War. In the real 2026, Tech CEOs now have [enough money to visit
 Space](https://en.wikipedia.org/wiki/Billionaire_space_race), a feat once only
 possible with [government funding](https://en.wikipedia.org/wiki/Space_Race).
 But, to be fair they still use government funding to do this in a more

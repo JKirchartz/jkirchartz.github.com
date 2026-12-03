@@ -5,6 +5,8 @@ published: false
 tags: article, 100 days to offload, AI, Art
 ---
 
+the thing is that the LLMs are a Plagarism Machine, they need all the innovation and creativity from humans sucked up into them to shit out statistical approximations of variations on a theme -- if one of these variants gives us a novel combination of pre-existing information by accident some creative and innovative person would have to recognize it and implement it for the machine -- soon we'll be able to give them bodies that can do this human-portion, but it still wouldn't have any real internal experiences or judgement; just pass/fail experiments building ... but the maths keeps showing that all the theories it wants to do would consume a universe or two of energy.
+
 Wikipedia explains that "Anti-art is a loosely used term applied to an array of
 concepts and attitudes that reject prior definitions of art and question art in
 general.  Somewhat paradoxically, anti-art tends to conduct this questioning
